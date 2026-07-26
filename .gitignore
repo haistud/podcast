@@ -1,0 +1,17 @@
+# Java & Maven
+target/
+*.class
+*.jar
+*.war
+
+# Node & Expo
+node_modules/
+.expo/
+npm-debug.log*
+
+# Environment & IDEs
+.env
+.idea/
+*.iml
+.vscode/
+.DS_Store
